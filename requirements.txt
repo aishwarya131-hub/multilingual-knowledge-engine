@@ -1,1 +1,32 @@
-ECHO is on.
+# Core
+numpy
+pandas
+scikit-learn
+
+# NLP + Multilingual Models
+transformers
+torch
+sentencepiece
+indic-nlp-library
+indic-transliteration
+mtranslate   # for quick translations
+langdetect   # to detect language
+
+# Knowledge Graph & Data
+wikipedia-api
+SPARQLWrapper
+networkx
+
+# Web App
+streamlit
+streamlit-option-menu
+
+# Voice (Later Weeks)
+SpeechRecognition
+gTTS
+pydub
+
+# Misc
+requests
+beautifulsoup4
+
